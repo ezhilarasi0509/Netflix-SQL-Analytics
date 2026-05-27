@@ -1,0 +1,4 @@
+SELECT COUNT(*) FROM netflix;
+
+SELECT * FROM netflix
+LIMIT 10;
